@@ -1,0 +1,61 @@
+{
+  "antes": {
+    "filas": 421570,
+    "tiendas": 45,
+    "departamentos": 81,
+    "fecha_min": "2010-02-05",
+    "fecha_max": "2012-10-26",
+    "semanas": 143,
+    "duplicados_clave_store_dept_date": 0,
+    "ventas_negativas": 1285,
+    "ventas_cero": 73,
+    "nulos_por_columna": {
+      "MarkDown1": 270889,
+      "MarkDown2": 310322,
+      "MarkDown3": 284479,
+      "MarkDown4": 286603,
+      "MarkDown5": 270138
+    },
+    "semanas_festivas": 10
+  },
+  "acciones": {
+    "duplicados_eliminados": 0,
+    "ventas_nulas_excluidas": 0,
+    "imputados_Temperature": 0,
+    "imputados_Fuel_Price": 0,
+    "imputados_CPI": 0,
+    "imputados_Unemployment": 0,
+    "markdown_nulos_conservados": {
+      "MarkDown1": 270889,
+      "MarkDown2": 310322,
+      "MarkDown3": 284479,
+      "MarkDown4": 286603,
+      "MarkDown5": 270138
+    },
+    "ventas_negativas_conservadas": 1285
+  },
+  "despues": {
+    "filas": 421570,
+    "tiendas": 45,
+    "departamentos": 81,
+    "fecha_min": "2010-02-05",
+    "fecha_max": "2012-10-26",
+    "semanas": 143,
+    "duplicados_clave_store_dept_date": 0,
+    "ventas_negativas": 1285,
+    "ventas_cero": 73,
+    "nulos_por_columna": {
+      "MarkDown1": 270889,
+      "MarkDown2": 310322,
+      "MarkDown3": 284479,
+      "MarkDown4": 286603,
+      "MarkDown5": 270138
+    },
+    "semanas_festivas": 10
+  },
+  "sha256_originales": {
+    "train.csv": "65834f65a2ddccc85d8f4bf6544f73625be553f8ca5f8fdee976b9d0c900e95d",
+    "features.csv": "56f4892cbfcd018afcb8703f8885bd520ef4bfdc4ee5d2f856cac6a1a3330de6",
+    "stores.csv": "88d146882923f04c85a24e0e0260a06ec09a173f3fb976a41b77b0d6003044d3"
+  }
+}

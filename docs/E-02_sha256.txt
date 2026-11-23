@@ -1,0 +1,7 @@
+archivo: walmart_clean.csv
+sha256: 93f409cc4d51aba9841d0887a5ead323833b152ce824f270bddef083b6498cab
+filas: 421570
+fecha_ejecucion: 2026-11-23T18:30:51
+responsable: UPN
+python: 3.14.6
+pandas: 3.1.1
